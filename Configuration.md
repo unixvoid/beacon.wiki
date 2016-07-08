@@ -5,8 +5,8 @@ Beacon uses gcfg (INI-style config files for go structs).
 	tokensize		= 25
 	tokendictionary = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
 [redis]
-	host			= "localhost"
-	port			= 6379
+	host			= "localhost:6379"
+	password		= ""
 [ssl]
 	usetls			= true
 	servercert		= deps/test.crt
