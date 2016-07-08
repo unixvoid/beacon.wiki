@@ -7,6 +7,10 @@ Beacon uses gcfg (INI-style config files for go structs).
 [redis]
 	host			= "localhost"
 	port			= 6379
+[ssl]
+	usetls			= true
+	servercert		= deps/test.crt
+	serverkey		= deps/test.key
 ```
 The config uses some pretty sane defaults but the following fields are configurable:
 - `[beacon]`
@@ -16,4 +20,8 @@ The config uses some pretty sane defaults but the following fields are configura
     authentication string
 - `[redis]`
   - `host:`  this is the ip and port that the redis backend is running on  
-  - `password:`  password to the redis database
+  - `password:`  password to the redis database- `[redis]`
+- `[ssl]`
+  - `usessl:`  boolean (takes true/false) weather or not to use ssl. Defaults to no  
+  - `servercert:`  relative path to ssl cert
+  - `serverkey:`  relative path to ssl private key
