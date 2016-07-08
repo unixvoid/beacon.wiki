@@ -1,0 +1,3 @@
+Beacon supports SSL out of the box.  The implementation is pretty simple, but results an 'A' on [Qualys SSL Labs](https://www.ssllabs.com/).  If a more lenient SSL implementation is needed you can edit the tls config portion of beacon.go.  The way I tend to use beacon is behind a reverse proxy (nginx) which I use to demark SSL, but the internal SSL implementation has been tested and is a very good stand alone SSL client.
+
+If you intend to put beacon behind a reverse proxy simply set `usetls` to false in the config file.
