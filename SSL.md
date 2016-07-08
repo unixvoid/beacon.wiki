@@ -37,4 +37,4 @@ tlsConfig := &tls.Config{
 
 The way I tend to use beacon is behind a reverse proxy (nginx) which I use to demark SSL, but the internal SSL implementation has been tested and is a very good stand alone SSL client.
 
-If you intend to put beacon behind a reverse proxy simply set `usetls` to false in the config file.
+If you intend to put beacon behind a reverse proxy simply set `usetls` to `false` in the config file.
