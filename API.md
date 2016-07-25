@@ -17,6 +17,14 @@ Beacon exposes an api for provisioning id's, updating ip entries, viewing entrie
   - returns: `200` : ip updated successfully
   - returns: `403` : client auth invalid
   - returns: `400` : client id does not exist
+- `/rotate` : `POST` : endpoint for rotating security token for specified id
+  - `id` : registered beacon client id
+  - `sec` : alphanumeric secret associated with registered beacon id
+  - example: `curl -d ip=unixvoid -d sec=yQHfXWrUMVDNaHoSkDhRhqG26 https://beacon.unixvoid.com/rotate`
+  - returns: `200` : new client sec, a alphanumeric string for authorizing/removing
+    entries
+  - returns: `403` : client auth invalid
+  - returns: `400` : client id does not exist
 - `/remove` : `POST` : endpoint for remove a registered beacon id and
   associating metadata
   - `id` : registered beacon client id
